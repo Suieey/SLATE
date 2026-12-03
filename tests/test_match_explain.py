@@ -40,7 +40,7 @@ class Breakdown(unittest.TestCase):
     def test_no_job_skills(self):
         self.assertEqual(skill_breakdown(["python"], []), ([], []))
         self.assertEqual(match_reason([], []),
-                         "This listing names no required skills, so there is nothing to match against.")
+                         "This listing names no required skills, so there is nothing to compare.")
 
 
 class Reason(unittest.TestCase):
